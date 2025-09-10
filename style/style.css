@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+}
+
+.kiri {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.kanan {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 4rem;
+}
+
+.card1, .card2, .card3, .card4 {
+    width: 90%;
+    height: 500px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.card1 {
+    background-image: url("https://us.shop.realmadrid.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F7nqb12anqb19%2F6JxABQufsEgWNtAxlpZVZk%2Fec7e6079445d59720422924dae908191%2Fpod_home.jpg&w=1080&q=75");
+  }
+  .card2 {
+    background-image: url("https://us.shop.realmadrid.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F7nqb12anqb19%2F2ZDeVDjRFuZtGLIPWVJo0S%2F9108dfeb8325d1f140854ff8bcfdf5b7%2FPOD-THIRD.jpg&w=1080&q=75");
+  }
+  .card3 {
+    background-image: url("https://us.shop.realmadrid.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F7nqb12anqb19%2F5vTebRSUjHrcq7qAcoUG2X%2Fb37c660dfafab2713b72c0321c27b507%2FPOD-AWAY-1.jpg&w=1080&q=75");
+  }
+  .card4 {
+    background-image: url("https://us.shop.realmadrid.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F7nqb12anqb19%2F31faY3ni5wrN9bJQI4IdmD%2Fa5ad586cba25d82d1782992df41ed2bb%2Fthird__1_.jpg&w=1080&q=75");
+  }
+  
+
+
+.inside-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px;
+    text-align: left;
+}
+
+.inside-card h1 {
+    font-size: 28px;
+    margin: 0 0 10px 0;
+    color: #111;
+}
+
+.inside-card button {
+    padding: 10px 20px;
+    border: 2px solid #111;
+    background: transparent;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.inside-card button:hover {
+    background: #111;
+    color: #fff;
+}
+
+.card1, .card2, .card3, .card4 {
+  position: relative;
+  width: 90%;
+  height: 650px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* efek zoom saat hover */
+.card1:hover, .card2:hover, .card3:hover, .card4:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* overlay gelap biar teks lebih kebaca */
+.card1::after, .card2::after, .card3::after, .card4::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0));
+  z-index: 0;
+}
+
+/* biar teks ga ketimpa overlay */
+.inside-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 15px;
+}
