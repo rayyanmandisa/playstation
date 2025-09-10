@@ -120,3 +120,32 @@ body {
   padding: 20px;
   border-radius: 15px;
 }
+
+
+
+@media screen and (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+    .kiri, .kanan {
+        width: 100%;
+    }
+    .card1, .card2, .card3, .card4 {
+        width: 100%;
+    }
+
+    
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        flex-direction: column;
+    }
+    .kiri, .kanan {
+        width: 100%;
+    }
+    .card1, .card2, .card3, .card4 {
+        width: 100%;
+    }
+    
+}
